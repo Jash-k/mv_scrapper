@@ -146,6 +146,13 @@
    "name": "Tere Ishk Mein",
    "poster": "",
    "releaseInfo": "2025"
+  },
+  {
+   "id": "moviesda:mark-2025",
+   "type": "movie",
+   "name": "Mark",
+   "poster": "",
+   "releaseInfo": "2025"
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28T07:17:30.774Z",
+  "updatedAt": "2026-11-28T16:44:26.464Z",
   "mode": "direct-mp4-only",
   "qualitiesAllowed": [
     "720p",
     "1080p"
   ],
-  "movies": 21,
-  "mp4Streams": 82,
-  "stremioStreamFiles": 21,
-  "stremioCatalog": 21
+  "movies": 22,
+  "mp4Streams": 86,
+  "stremioStreamFiles": 22,
+  "stremioCatalog": 22
 }
