@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiku_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiku_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261128%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261128T163858Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=841c159d6fbab5ab76663ebc8d405f805001ff9e5fcf1ee53f47c931ce4fad07",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiku_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiku_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261128%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261128T191029Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=4f6324bc00e6a86372fbf2a7f2aaf8f63c9b53f72b3dcca4447c0f5649606bbd",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiku_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiku_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261128%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261128T163903Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b24723f0a7f72137671d60b23db1a8d1965afe780f6a73ae15d634437953d55d",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiku_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiku_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261128%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261128T191032Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=35198eb4ba431130e17611d845aa8eac66fe566e6e4ccb3e800e5074916c8b3a",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiku_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiku_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261128%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261128T163913Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=1183ae4f7249f9ea23341e20dc65970e1b6dd6de73acd43ca8eb6dfbb44c100f",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Haiku_2026_Original_720p_HD_(950_MB).mp4?htag=882382c18fa42377ab2833923c83af43651702e7b2d32cecd1d8493a048d8da7&etag=1795893040&ztag=6b723dc9b598e4d191a49bdc3a79b889736879e02c494a974866dfa0c2a6d09f",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiku_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiku_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261128%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261128T163919Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=fd53707faeb22a9444639bb05867425f9b81bf383ecc588c00f9b318c0d2f618",
+   "url": "https://site.fileraja.click/Moviesda.Mobi_-_Haiku_2026_Original_720p_HD.mp4?htag=c06a03ddeba97e7d3139ff2f2108341ce859f9d58d41a4b46bf3555d7ae68aec&etag=1795893044&ztag=c5dfd9447d68188831279de0568b8c9a3c1742047b3045435d396cba05e3e9dc",
    "behaviorHints": {
     "notProxy": true
    }
