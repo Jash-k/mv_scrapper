@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://site.fileraja.click/Hanuman_Ansh_2026_Original_1080p_HD_(3.5_GB).mp4?htag=99c6ae5666a08e6909422ebdebde56d8950b83b0ac72dbe5dd93d0dd46bfb9c0&etag=1795913946&ztag=d617562b2c21d0ef13f6b3ee1e5862bb3d0bd5e7edb36b72b028b7ba1e95dbc8",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Hanuman_Ansh_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Hanuman_Ansh_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T005909Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=c52180fd5a5e01cbd840838302ef69c4f0a63013ffcc3ec462486b723b89d312",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Hanuman_Ansh_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Hanuman_Ansh_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T005915Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=81032a27d46d997e5c7ad9003018cb2459313233eab72f604e4b00808f1e4c65",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Hanuman_Ansh_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Hanuman_Ansh_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T005918Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=28b3549d490538bc4a30d189768c4554123d8a67bc369fe814f5899aaddfd71e",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}
