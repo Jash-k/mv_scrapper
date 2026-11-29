@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T070911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b2b87ab498f14bbce2b97e791246b7a8d36d1634e7008e483e09b9e62d762cbf",
+   "url": "https://app.kollybytes.xyz/AOT_2026_HQ_PreDVD_1080p_HD.mp4?htag=c173f5492e756ef91394d4f1a09ab8b4ccba73f67e9536ed42a14f73209b42be&etag=1795957854&ztag=ba5b8f1f5cbdff8923ab55ccad51056190e831e7f39495f7d868b2bba81a1f77",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T070918Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=5e494fe1562eea5df644b200782ca741c46b9212ef331253ef342408431b2903",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T131103Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=39cd89b8a2f6546181c030c15f1f1f39047c1fc74d763bce66278ce4956f7c64",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/AOT_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=f4015bf63717fb28b82db3b0820ee86f34d5825d4f1a3bec5eabcf633e7cc855&etag=1795936161&ztag=433e6b7c56ce19abfbebe7f5b3d9d9b912dedc4c8176d395c7ae8bceccc624ca",
+   "url": "https://site.fileraja.click/AOT_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=1a42e451193d9da6967d0ae38d9391a87c271fe6ddb84cb77f2f992f68865a5d&etag=1795957868&ztag=f995a41bc1a2c5af490848a1b596561c62afd2684713acb9d65de6db9524a608",
    "behaviorHints": {
     "notProxy": true
    }
