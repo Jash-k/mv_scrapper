@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/AOT_2026_HQ_PreDVD_1080p_HD.mp4?htag=c173f5492e756ef91394d4f1a09ab8b4ccba73f67e9536ed42a14f73209b42be&etag=1795957854&ztag=ba5b8f1f5cbdff8923ab55ccad51056190e831e7f39495f7d868b2bba81a1f77",
+   "url": "https://web.skyvault-assets.xyz/AOT_2026_HQ_PreDVD_1080p_HD.mp4?htag=f13a2e7eedb4b579edb80b6d0eb14a4c9864c083e127624e17c7aef5825dfbff&etag=1795979375&ztag=c4baab1d0ed17ece2691d30566194ca05705c58db0ff5b7cb98288a6ce408d0d",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T131103Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=39cd89b8a2f6546181c030c15f1f1f39047c1fc74d763bce66278ce4956f7c64",
+   "url": "https://web.skyvault-assets.xyz/AOT_2026_HQ_PreDVD_720p_HD.mp4?htag=a4f17d356968fb75d0a22393ef5b2edfd2a23bdbe3f48a9d098ade0f303faf2b&etag=1795979382&ztag=f264703e0cc558cd1ec0889c01a0f7ec224f920e918dafc5b9c31c040cd7ecb8",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/AOT_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=1a42e451193d9da6967d0ae38d9391a87c271fe6ddb84cb77f2f992f68865a5d&etag=1795957868&ztag=f995a41bc1a2c5af490848a1b596561c62afd2684713acb9d65de6db9524a608",
+   "url": "https://web.skyvault-assets.xyz/AOT_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=5df9a97a1be3a4411279c23941b63a058f161d48342a4b083dc83a0d77f51a67&etag=1795979386&ztag=2799a575a38b220a9e5f9707be0f1e218d50e31f0b3537edd6837773ac2d2638",
    "behaviorHints": {
     "notProxy": true
    }
