@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T190725Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=dc6a7ca3891c480c89e1a23f581deaed709f2f5343be13812958051814a10e15",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T010901Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=00f94e1030ec82142d52b525afba07e7da90b80a2023f21818f2393f97fd9821",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_(1.6_GB).mp4?htag=54ec95b0f7b70b31aa0b8a7617b4bb6da256deb80f73d1e98958cb1854044e5b&etag=1795979249&ztag=da13671456f91a5b90d789ca40c30103af942dfcd70587bb3eef1937ef973b97",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%281.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%281.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T010907Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=e1c65414b865b31f86a40481db56439d505ea988cd010ec05560085a9f8dcee7",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28900_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28900_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T190737Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b23a7ece4f47a57dc75f31fc15d8d45ae1ee885e7b54f73d180cb6626040d84b",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_(900_MB).mp4?htag=86af92c1b091c18ed33d52f2848d05cbda5312a83fbe419b73c7555afb445b34&etag=1796000957&ztag=98a1120ae18846507a569f3722474108830b004d210e82208f03be57464753f7",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD.mp4?htag=8d34a4190f6826822f7aabbcd2d9e325b9e0890193d0381ce7381f215839f3af&etag=1795979260&ztag=18815f6108c3181ec91e64fc7daf2620ee59031382f892e6f86f03cd37deb77a",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD.mp4?htag=8338f1ea4f2fb8a996afd96ed6723d93b2a8bfd86e0e702fb8fb909d171ae764&etag=1796000963&ztag=a8f25bd9262f57eb63875a8099b4675cf9f434ee0e436ae4223ba90b8c84c02f",
    "behaviorHints": {
     "notProxy": true
    }

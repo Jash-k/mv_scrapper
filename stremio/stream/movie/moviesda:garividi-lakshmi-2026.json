@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD_(3.6_GB).mp4?htag=1dcb877effe0469328a5888d3b49af72e50e18df027d797fb140ca6719b93f7f&etag=1795979218&ztag=0306ebacea18b31a20637b242970bbc93c43b3b74055b2359f98832dfa8ec6d9",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T010819Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=3673749477f9449a4d8fcfe7a9d8a0e7e80bf807f66bf8917dccbf87a578741a",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T190702Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=f674e45259ea88aa121754c3732e2250021cabdfc60ed1b8be87b860791e9d53",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T010826Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d8f9528ac89c7e0ff21408afefb3b730ae86b2bf1849073e6b4122e7d6edf372",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261129%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261129T190709Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2810b1e16352b54bb124ff0b7e94890e9abbc95a5f7c31e578c93b7f6200cd86",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD.mp4?htag=0f2651824b7d529940751576db2faa8e571b04b09ec38a9ae100972cf6433dd4&etag=1796000917&ztag=4bb4c45bd8de145c4db0701ee2ff9695ceff460c3b7cdbe61e5e385ad1bf4c14",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD_(850_MB).mp4?htag=648edad69654be6821107ae393aa445fb78b43848befc72033d3e11e8db14f23&etag=1795979233&ztag=8d082e48e9068a38242499228a7a462911d65a309183e7cc2c4e367c6795a91e",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD_(850_MB).mp4?htag=a6be26d51665093b779df9259588b29ea957238e829388ca6803d768c1bd1113&etag=1796000923&ztag=751b4d486ca02b3dbdf162abc443ff293fcb137387305e9e631678c7d6d2e1f6",
    "behaviorHints": {
     "notProxy": true
    }
