@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T191151Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a7cfdcdf670e5042a16da748e8745a09156d6397d5066a375f28573613cda346",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T204719Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=97dca11abae5b5ed81df889d17134b53460f90343911b675e3a59deaefdd515e",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T191159Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2d1c0fcd27d9b6d87daf64959238746e2cfe6fc0304f0ea2aef52a5f6f93a3d7",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T204726Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2f2c01985b022dfc73ad444bee06bc9ebfc14e2df37937fbe4293c7e78b65cbe",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T191205Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=c0f1c9026c5cdae702d00899557abb0765aa2d56ed7787b9e23c001985f87fed",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T204730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=4505f3a9394ec3c0fed7173c4a6b9c6034d65304141e7e63c47d46e6e746bad0",
    "behaviorHints": {
     "notProxy": true
    }
