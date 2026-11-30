@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Anomie_2026_Original_1080p_HD.mp4?htag=97dc3e45939ee85e78df87af06a31325c915efb9552033dca82bd05129b27181&etag=1796001100&ztag=21fb9baac246ca28b3718a07a91c50aafce7413444fd2d5bfd82788c40c04e76",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Anomie_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Anomie_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T071130Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ab02cc13578f16e8be7197dfeffb16633537dc89a3b12dfb217d2ce25427c4de",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Anomie_2026_Original_1080p_HD_(2.7_GB).mp4?htag=d74af87ae2e46ca079493bcf772e8a29a83e089365dde76d4f335c46e376f520&etag=1796001106&ztag=b67d9ff7d40592c790d893b7ecedb2df9919912486ef4a95f5f9ae7d36a08544",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Anomie_2026_Original_1080p_HD_(2.7_GB).mp4?htag=b100984fb5aaed5ac49893abe3d60897ef42d4a3afc1f95e64c22a4f6517c889&etag=1796022696&ztag=4e2e819180e29377844c6478eed9cf58836bd1378929fae895d4bbcff1c976ff",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Anomie_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Anomie_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T011156Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b3074bb3f50b4e69a766d251013c25c6ae09d2e2e85d6069adfc8bbc108d22a7",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Anomie_2026_Original_720p_HD.mp4?htag=dc558a995a7c623ecb78688fb7039f20d209638d59eba3f2c076855699aee66d&etag=1796022707&ztag=5795962d08be34622f4c5d8399e5c15660e7443a43682d00884305adc51cd150",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Anomie_2026_Original_720p_HD_(800_MB).mp4?htag=ccd090ecd15883f909310e5878661b3414a5afcbe5bf9ae735f0af589cc5c99b&etag=1796001122&ztag=2a6df1666d6d91e93f00194ba872238080aac8e2e1e61ad0dd0ee2d86cf82afe",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Anomie_2026_Original_720p_HD_(800_MB).mp4?htag=dfaaad6428b366a77e5480b4277534c4b42236914fad2daedb6ffe7301284bbd&etag=1796022713&ztag=7f0863146ce3abd6d61dd2c5018e8fa97ff231fb87476bb9a1abc646eee99f50",
    "behaviorHints": {
     "notProxy": true
    }

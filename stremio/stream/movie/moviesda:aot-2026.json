@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T011220Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=8dea6433833bb59c3f5c9cd5ab76ca0fdb57d3fc15b6dfe0865de2e4e984f098",
+   "url": "https://site.fileraja.click/AOT_2026_HQ_PreDVD_1080p_HD.mp4?htag=8020a8fd1bde947430d99fc87edf492b6a08fe55f06eaceb9ab03e8d7798a11b&etag=1796022732&ztag=ad2ad0e20d94f19ef371c017eb329819e5def666d4d27fdf549e08719314d876",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T011231Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=c74e8f3a9c37c6f03312fabeb9d93221f7af7bf2b6ea2812c9a600a5acae13fd",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/AOT_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22AOT_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261130%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261130T071223Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=6f833ae87774ed5a76f04d149ff6d1d6851cf3b2c73db3cb70a908d9636a930a",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/AOT_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=7a37b94caa4a6d089a9b9ce36fb25d36ecbba18d46befe146fa1c928ac3efa46&etag=1796001157&ztag=f6a8711e288eb6c0cc897c387755f22c1d775cfc8b32676eca6cbb6e67bc1529",
+   "url": "https://web.skyvault-assets.xyz/AOT_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=c34e850ffd3a891f06d068de1583ea4e89f83eb99437d0d3b14ce0857a02e051&etag=1796022749&ztag=72ed447d9cd1b16f3053694f17a2d695ccfbfc16e84bf6bb951922aae9a6ca04",
    "behaviorHints": {
     "notProxy": true
    }
