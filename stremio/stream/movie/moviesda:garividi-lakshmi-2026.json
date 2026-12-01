@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD_(3.6_GB).mp4?htag=f8cacad2313c33b3c9b3e714e40aa8402532ee09fbba2ea72b09f49f34050816&etag=1796087334&ztag=56af9407817ef7882d8e88cd73992ef55221e757d9e84722ed9cb0c4b036fed4",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T070757Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=7581b83502dbf234adc8367759c62febb668d465ed36032c06901b168920d0e8",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T010859Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=3574caca086e7a080b70e168c54ec661d0f2051c8cb3bf61cc8c7257a42a67ec",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_1080p_HD.mp4?htag=3bd4a140034b1d0c6d9357be91a59c2e541a5b36fe9005f2d947c7f20575df48&etag=1796108881&ztag=8ad5769054cdeb6cb7bde9b39a3f3c1616e4e2e0dcf5a2c7c48c4d3fb4ec44e6",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T010909Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=870a1d91ba9821d524ba17e1f5048130b5bc051041f6a190ce47b5723df1a999",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T070807Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=965baea6207b1e9b683704346739b549340f75aa5398ddd6869f06c41999bfd6",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD_(850_MB).mp4?htag=485a89ff270ae7d9145ad0144d71f6cde2f671932b6864c6f45f13c12ae6cd01&etag=1796087354&ztag=758a6d34be799c6d1ed5352b1170a69a454acb16c7753a61db3bee40fe518aa5",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD_%28850_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Garividi_Lakshmi_2026_Original_720p_HD_%28850_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T070811Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=1c2e450c3c451803f1e51e8f5e26420b5a8119e54986891d30f0dd1b24dffd5c",
    "behaviorHints": {
     "notProxy": true
    }

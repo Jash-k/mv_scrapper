@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Happy_Journey_2026_Original_1080p_HD_%282.1_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Happy_Journey_2026_Original_1080p_HD_%282.1_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T011006Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ae8fa102dbb728e2dac392ce406cce9c677e6ec8d7519d0a25bbd8781aac35f8",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Happy_Journey_2026_Original_1080p_HD_(2.1_GB).mp4?htag=7c5718334930c729ba06049a0200ea5f0867450ea8441093be2037e2a2e2b79c&etag=1796108928&ztag=88665574e01c3c61eaad1eea7be509017a052731f12fe41c080cf47f5cd49dce",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Happy_Journey_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Happy_Journey_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T011015Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=deae8d5190ffbf3d31445b36467bf2ce6e17a48e026ecbd172aa314567cf3d24",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Happy_Journey_2026_Original_720p_HD.mp4?htag=10000b1198fed752046ea649e34fd542a176084e1754c9b065440bac0c2c94f2&etag=1796108935&ztag=ebd210c91fdc5ebfb1b094d57cbc490616097a81aa5e5f99362c4199d127ea4d",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Happy_Journey_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Happy_Journey_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T011020Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ea53175169452d85b166a718d8020a729b9211dcf78476231d36bc775aa98cbf",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Happy_Journey_2026_Original_720p_HD_(950_MB).mp4?htag=d23a847d86fb3d567b4f9daad8b42418fa6c67a7a53e72002f662964cb7a7ce1&etag=1796108939&ztag=6d931053aa72001e2d90838daeeae29650e358519d3deb2d02afd545eee4305f",
    "behaviorHints": {
     "notProxy": true
    }
