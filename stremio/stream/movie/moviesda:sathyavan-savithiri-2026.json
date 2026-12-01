@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Sathyavan_Savithiri_2026_HQ_PreDVD_1080p_HD.mp4?htag=b7600bc714e088d887f63da3954edfe627c491746f714220257de25516e56410&etag=1796108977&ztag=a36844159adf22549ec598b2f6437a163f6ddbb1b38339b0dc1440f2adc63143",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Sathyavan_Savithiri_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Sathyavan_Savithiri_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T130927Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b99a6bcc83e4fbde18bbb378ef2a350181b6832f4cc8b9abda7e8db9d4af8b90",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Sathyavan_Savithiri_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Sathyavan_Savithiri_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T070944Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=7b606c90a8d5021d30afddb96244a82df431f830b7ec8a7f5fbf40403904a56e",
+   "url": "https://web.skyvault-assets.xyz/Sathyavan_Savithiri_2026_HQ_PreDVD_720p_HD.mp4?htag=d8cc956f08eb6d049754473c975d00f839211a1b549214b0afe432603cc458d9&etag=1796130573&ztag=5ba4aa73f9d9e7a4e0ba10b788696fca87f46b165d1c1dcc507496b1ce16686f",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Sathyavan_Savithiri_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=fd3851cb1cb5466a66a49a3d0500a3d6a35e820c98aae672171c6cca1a52b5e9&etag=1796108988&ztag=2f7bc30e036f2bacc1767443342b3b6bda7db77c556c5ee4552adec73e653eef",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Sathyavan_Savithiri_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Sathyavan_Savithiri_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T130936Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=000e9801626fcdfbc687c7b0c4879036333ddb95370e7d4822f74be17872bed4",
    "behaviorHints": {
     "notProxy": true
    }
