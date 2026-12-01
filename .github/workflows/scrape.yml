@@ -4,7 +4,7 @@ on:
   schedule:
     # Best-effort fallback only. The reliable 30-minute cadence comes from the
     # Koyeb app calling workflow_dispatch (GITHUB_DISPATCH_* env vars).
-    - cron: '*/30 * * * *'
+    - cron: '*/59 * * * *'
   workflow_dispatch: # manual trigger (UI button) AND the external cron target
 
 permissions:
