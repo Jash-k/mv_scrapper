@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T191102Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2d21dec3bcebc819b4918b38554220d967c42097e25ec11630fd9e7f8593ff14",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T010907Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=4585455bc82530e8fd3454ba6d2d3a1e5f09d90341b7027e5ad6adae21b513b5",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%281.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%281.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261201%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261201T191108Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d60b62e591e0e0a51a6a151866384b0ba92a6e1aecf695b448357b45df258f43",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%281.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%281.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T010911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=802b63537fc6cd769e443870a14593a41010b2c0d04dfe9548caf0b4579da2fa",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_(900_MB).mp4?htag=286a580b3a4b3af8f8027e757350b378cfadc2c1dfb3865e96c5dd028c63a1f1&etag=1796152280&ztag=e79f75a632f704d491d9b9b70d207c4e92e3aa997b636761778ec3e04ba2842d",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28900_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28900_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T010918Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=cce8c2093f26ad2ee3a8eaaf792c5187d5e02ef2ff549be23a21e56c63aab803",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD.mp4?htag=77d7c3fea9f8f232a80ff99c1c567a4df110dfe2fea88718b00969476cebba87&etag=1796152286&ztag=41813dd46d3a98b4c3f333bc957a06a8c83a82bb64d56a3473834987eb009019",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD.mp4?htag=9366a3307cb6390a48531bd0b74b8b0f48a3f809ad7dcf2899d4e82621a482fb&etag=1796173762&ztag=3ab26ba103b30c462d378680ca74e2a350bc1c80df099fc224df1cf2768880bb",
    "behaviorHints": {
     "notProxy": true
    }
