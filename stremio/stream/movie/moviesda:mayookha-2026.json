@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Mayookha_2026_Original_1080p_HD.mp4?htag=2227b91be1425c89352364b501494e220a3db9346de46e71ee9a598b673def50&etag=1796217087&ztag=2051135c4869d44dee9c023ab9c89814d92e1e7ba3e8c2212907b83f1656b162",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mayookha_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mayookha_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T191234Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=00d57c3a4b2af18ff6e671a79ba6ea9ca3fe2d5f0b120d1d89951865bad4fa73",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mayookha_2026_Original_1080p_HD_%282.8_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mayookha_2026_Original_1080p_HD_%282.8_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T131132Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=afcf5714f543e7bfeca2a4a39ea404e46340bebf99f29b175a71f7edf463700e",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mayookha_2026_Original_1080p_HD_%282.8_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mayookha_2026_Original_1080p_HD_%282.8_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T191240Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d067f7f17877f6a26c795d87728f1277c27ee78893affeb8abdaff18fabfefd3",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mayookha_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mayookha_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T131140Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=59d20e2ee5dde543f6007cb7c8088e842b1551a8cb72c116322f6ecadcd0f562",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mayookha_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mayookha_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T191249Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=36415fa75908f965dee3661b5e45b4990e9e999ce8fd612728455f3035b5619a",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mayookha_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mayookha_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T131144Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=825f688421042e75337465022657a72939b5b22d1a2f4b75e723ee19c2b8f358",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mayookha_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mayookha_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261202%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261202T191254Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0ff2d4f2b74c78ae0eaacec1b6d301a9c5cfafef8cbbc8cc3ab7a683554fec76",
    "behaviorHints": {
     "notProxy": true
    }
