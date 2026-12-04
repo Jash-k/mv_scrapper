@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Scene_2026_HDRip_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Scene_2026_HDRip_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261203%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261203T191048Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=8248e618754e8f1f06ac3a1450a64cc647498e6d16314aadc214ee4c404b425f",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Scene_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Scene_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261204%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261204T010900Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=bf400ea5969dd2e411b6e419cd2a36988f302cae4ebe69c909ee7be9fd43c630",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Scene_2026_HDRip_1080p_HD_%281.7_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Scene_2026_HDRip_1080p_HD_%281.7_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261203%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261203T191059Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ad93bec296e0003ed225de1cd55c5ff7775d881820a50b43072bf6f4c807f1c2",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Scene_2026_Original_1080p_HD_(3.6_GB).mp4?htag=209a80ae1b4d343b337ec6677b3630e9ffd135de8ca278c18d4927bf2b445a8b&etag=1796346545&ztag=0e2859207787df8b9414c64ecdf82c557e439691ee50a2092ccd3002932087f1",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Scene_2026_HDRip_720p_HD_(950_MB).mp4?htag=1385a210db067612104e03dd2a42f41a9a02264e40d1aa8260ce4ed87dbec079&etag=1796325078&ztag=c64e5df904c63bbc35031c7cc3f0b2d0c542dc161d685fd8c57deb2074963717",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Scene_2026_Original_720p_HD_(950_MB).mp4?htag=b53918a014e23f6e18e37fa623e2d88d9e24c5c8ce4a3bcf5cca59987357e0a5&etag=1796346555&ztag=401df2d76b27eb4d1930e9676dc2f692b829866c17311226fd4c0c76626019dc",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Scene_2026_HDRip_720p_HD.mp4?htag=02dac595936d8bf4071df3e82bd6b7fba86c7c7df6fbdc9141c27e6374e30298&etag=1796325091&ztag=0f008f4e1bbe531fc00aab4c670d2ecaa0fa6dd1fb5b5fee4af7182d8d4d56a5",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Scene_2026_Original_720p_HD.mp4?htag=71133919da5b01bfa979ca8c2fc26b62ff613cddf245c5e8d727d2cbf640a5e0&etag=1796346560&ztag=143eb605424f027e557536fa8227293c88ecfdc2f6dd60f26e3f6035110ed8fb",
    "behaviorHints": {
     "notProxy": true
    }
