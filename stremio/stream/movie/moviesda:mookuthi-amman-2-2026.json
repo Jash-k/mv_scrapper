@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261205%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261205T011052Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2e53687de85aa4f2e704d4dc1e2de40976d902255dc44f60e253c72a6db52ded",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261205%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261205T052816Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=044104dfa62571272d4bde9a6c5c7b1ed9e97134c3beeebf159aa06814291936",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261205%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261205T011059Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=dcfa5d39796e4679f1cae5754d87558ec4a1acd42a4d498f5850937cd324bf77",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261205%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261205T052822Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=815a75c2995aa8bf5d742f9619d5047af849b0e83f8ad3f00c5927a9c31e496a",
    "behaviorHints": {
     "notProxy": true
    }
