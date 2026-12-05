@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261205%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261205T052816Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=044104dfa62571272d4bde9a6c5c7b1ed9e97134c3beeebf159aa06814291936",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261205%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261205T071033Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d2114dd8faf5e562e4b3180c5cf6877305ec98ef9390a07c125b6f162909b08c",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261205%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261205T052822Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=815a75c2995aa8bf5d742f9619d5047af849b0e83f8ad3f00c5927a9c31e496a",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_(950_MB).mp4?htag=2607794ae038e1751cb24e21f181b181c3d3d6a7164a317c8895e33fc9ac914f&etag=1796454639&ztag=a3544d10918672d0b9abeaf17f422627ae9345928907efd04705ea24df87c91b",
    "behaviorHints": {
     "notProxy": true
    }
