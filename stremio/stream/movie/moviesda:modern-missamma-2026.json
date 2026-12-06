@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Modern_Missamma_2026_Original_1080p_HD_%281.8_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Modern_Missamma_2026_Original_1080p_HD_%281.8_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261205%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261205T190934Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=60bac281df030f7800132d7cc35ce949acb51cf52735494ae7c02f95822bcd2e",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Modern_Missamma_2026_Original_1080p_HD_%281.8_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Modern_Missamma_2026_Original_1080p_HD_%281.8_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T011023Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=926114b96eba532e50b2d36d97f006dac0ce33baa0742ab6965339b6f6b0392f",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Modern_Missamma_2026_Original_720p_HD_(550_MB).mp4?htag=dd2cf5ead9ce10a6ddde0f5ea011b02ea302fcc44d2d25690c474dd4b607a563&etag=1796497780&ztag=4e46f7e3f3e0541964531e0aba7432527af322e0b89388dd42e7ca182de3f06c",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Modern_Missamma_2026_Original_720p_HD_%28550_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Modern_Missamma_2026_Original_720p_HD_%28550_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T011033Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=06aea6bd9044fbefc7807ae8e267e16ed29923b5d4c14eff0d78a76cc86086d9",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Modern_Missamma_2026_Original_720p_HD.mp4?htag=6d5983fb7479387d6d40f929aa2eda78b797482b6ab9117c45c391a804986db9&etag=1796497784&ztag=c779a34ad8535d511412ec3732dc29eabb2a675a369892e74ffc8345a05882b9",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Modern_Missamma_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Modern_Missamma_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T011038Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=8c6586c8260c4e42c26ba3fa5cb63b159dcf6c1b62930cd01db9a36cad29488a",
    "behaviorHints": {
     "notProxy": true
    }
