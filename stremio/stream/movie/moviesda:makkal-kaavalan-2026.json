@@ -1,0 +1,25 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/Makkal_Kaavalan_2026_HQ_PreDVD_1080p_HD.mp4?htag=96f8aa7f71df1c684976b1357bd110087d54ca957c97fc763bb7eb653a9de31d&etag=1796561219&ztag=162ea3ba5f5fd657b368abfd565f6e2c068d34da185ba770f3db3297efdd296a",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T124705Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b4a0381f805bb586fb4ec68d15ae208fde11e57d1155819e3a6ae7067287c145",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T124709Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=bef8c021f2e95225a69dbed19d8ad706587a7e326ca082ba9991cb17e1549f53",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}
