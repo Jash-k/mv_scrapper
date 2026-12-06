@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://site.fileraja.click/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_(3.4_GB).mp4?htag=fd6fef846c0a33d785b08837a333e75a9be8c381513a53cb89723b8c71ea94ac&etag=1796561375&ztag=0672b8876de984028bc6145b6dc3969d16111a540c3aca06a6763c4d27d1a667",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_1080p_HD_%283.4_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T223727Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=3225777085cc6b20d21227cf69d9c1994d2c368b9a08ccb2cece59083bdd8496",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T124941Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a91df33ae4dcfc402685cba6dabae67c1c572e874686113d4a52ff640946ecc3",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Mookuthi_Amman_2_2026_Original_720p_HD_(950_MB).mp4?htag=d5b3aa61d3addfb013702520af392fab52da79c73ccd2ac1a65e6ed6e36cbf30&etag=1796596656&ztag=0eca299143c331e09c9bd07d85fbe1da2173c675a26760cefebcaeafb4c4bea0",
    "behaviorHints": {
     "notProxy": true
    }
