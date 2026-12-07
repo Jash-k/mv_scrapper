@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Hanuman_Ansh_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Hanuman_Ansh_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T223836Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b0c8838abfce87e1c908399293b989e88724f5733eee2b4bd60e2a64118f3d40",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Hanuman_Ansh_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Hanuman_Ansh_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261207%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261207T053019Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b2c550abe0f6b9621886be9cd08617623081a37c484dafeb926b319b8ad7aeef",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Hanuman_Ansh_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Hanuman_Ansh_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T223841Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b66eb541d56c82ba82456d2741e607d9efd8da839ce03cbc6dc0e9ac23843244",
+   "url": "https://web.skyvault-assets.xyz/Hanuman_Ansh_2026_Original_1080p_HD.mp4?htag=458236eb81c21944f3c484998bbd6d6dbc2b54821ee5496bd7042d9b42139f65&etag=1796621422&ztag=6ad44b7988dc05aa20c4badfdf9483421c09daa2e20c28d064eaf17454faf163",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Hanuman_Ansh_2026_Original_720p_HD_(950_MB).mp4?htag=21e2f8eb403fd793244b49275fc46bedd6a7c4adf592b4e0f49cbef6f1a10a28&etag=1796596730&ztag=f023fcb674c263a2b5632c394f21a3b5b5f251305b70f2d2211f236bd152ea12",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Hanuman_Ansh_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Hanuman_Ansh_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261207%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261207T053028Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2223283d5437c7379975fe2f46453a1ab2d4e0f49cdcf1626a7e9df415490f2d",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Hanuman_Ansh_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Hanuman_Ansh_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261206%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261206T223855Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=56a9482c358419e52e3b9d7ee40519583ad8db8b86c96c79bfab6a56f0bb07e9",
+   "url": "https://web.skyvault-assets.xyz/Hanuman_Ansh_2026_Original_720p_HD.mp4?htag=a282361ec438117784e280a612ddaa1919de6c435fc92e5ed64642c62a087ec9&etag=1796621431&ztag=3bdd15861ada5ac6cc4debb2c7b052b0f56ff9dd3e30342601abf9c0883f8bf9",
    "behaviorHints": {
     "notProxy": true
    }
