@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261207%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261207T052823Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=85e333065076c3e12ca85a444211f44833267e9922cd15b03213997f5a86c240",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD_(3.5_GB).mp4?htag=bf92ce185393b979fc292860d9e3ffa1fa25e28a0c4914133ea1fa334b5e6071&etag=1796721194&ztag=480f1a543c10690d03793208672b7597d0c7ee01293d63ea7c9fa5914d90b54f",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261207%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261207T052826Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ba7e9223ae1ddab1e2461e211b780c447526f5c9581589f2b875dced832232ad",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261208%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261208T091320Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=3b3e63aa0307f11326c21e64af7af7bb5b4896e85ad8479ceb2719c0b528136a",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD.mp4?htag=05bf7cd94822347d6b234d1dc75a56fc98c6a017d8a19186e1acbafe84904eb6&etag=1796621312&ztag=06d08de08ffeb46c7b50020b20cbfbecec071a11367df1686fe8a170a1f754ef",
+   "url": "https://site.fileraja.click/Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD.mp4?htag=6fea9659e6dbc1f1a3321e24c8300da0a3012ecf50fde5af839a1f613afbca51&etag=1796721210&ztag=4997274e6ce0984046ec27b6faf2f785f49f771c9ea79c9a83f08e42565d7d92",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD_(700_MB).mp4?htag=ea130cfc8acf698660e05ccffec5416f77d52c4fadc538c1db2b34e131fc2ad2&etag=1796621315&ztag=72721124c274ead010b7a86565c8276c5d189e148a5a8ca8c76fe5780c3bbf31",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD_(700_MB).mp4?htag=45f76bac74773e61b246ed4e9d8958ade1035cba6a8786cf0876af6fc5e90699&etag=1796721216&ztag=2d2121cd9be3238aa034c6c0ffe6f754e90a77e356312df85209f3a97bcb9d32",
    "behaviorHints": {
     "notProxy": true
    }
