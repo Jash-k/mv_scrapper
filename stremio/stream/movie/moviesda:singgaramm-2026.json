@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Singgaramm_2026_Original_1080p_HD.mp4?htag=5b00051a46afbd5dbe8c19f9fba696eec536cc3e155a7b1fd298a9c73426756c&etag=1796806008&ztag=ff7a80230230f824f00181eea77257dd971a3572708c05fd022318f900f6e526",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Singgaramm_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Singgaramm_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261209%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261209T084651Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ddfb91abd3c00b15c2b1560915bb84e77ae6a0e692383e2538bfdc6915c84294",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Singgaramm_2026_Original_720p_HD_%28800_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Singgaramm_2026_Original_720p_HD_%28800_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261209%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261209T084658Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ca0710aab7961335c8dd82766efd75d69e68bb88912949aa7995f3bdedbe2549",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://site.fileraja.click/Moviesda.Mobi_-_Singgaramm_2026_Original_720p_HD.mp4?htag=444fe2fa9476fc603c29928c057e6ebe6221e7faf1763e6df16c4fed0cd56d91&etag=1796806021&ztag=64b1e503116fb940f997a816604a34fbe06b5594d3a052b811301cc3a748acc8",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

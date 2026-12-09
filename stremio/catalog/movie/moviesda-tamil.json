@@ -1,6 +1,13 @@
 {
  "metas": [
   {
+   "id": "moviesda:singgaramm-2026",
+   "type": "movie",
+   "name": "Singgaramm",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:makkal-kaavalan-2026",
    "type": "movie",
    "name": "Makkal Kaavalan",
@@ -81,13 +88,6 @@
    "id": "moviesda:aadarsha-kutumbam-2026",
    "type": "movie",
    "name": "Aadarsha Kutumbam",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:garividi-lakshmi-2026",
-   "type": "movie",
-   "name": "Garividi Lakshmi",
    "poster": "",
    "releaseInfo": "2026"
   },
