@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Maya_2015_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Maya_2015_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261209%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261209T085006Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b2e066cc126eb9783bf1618edd8985b0d55fd9667e7710f788aaa53268e4b2b3",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Maya_2015_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Maya_2015_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261210%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261210T080028Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=729fb9725e243ae97356b402f60bbf010209ff590048f4a68da2dcc7d6cabbe3",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Maya_2015_Original_1080p_HD.mp4?htag=7c8962cf8782d3d32436d2f8c38fbb6e66395b84c2add7029f9cb9fcf84c0976&etag=1796806209&ztag=cb77045744b11c1e6fe990c5154dd289eae2b70116991cd6e7d9134d1c6d1ba6",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Maya_2015_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Maya_2015_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261210%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261210T080031Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=4222aa8dad26b1226c9eed39e9a5d40b7f6e239b0ef59345ad9983b405b38c8b",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/Moviesda.Mobi_-_Maya_2015_Original_720p_HD.mp4?htag=cb773786cd046c50fc7ec60b0549381cc17377623cdb1c8e70561af430648679&etag=1796806215&ztag=fa81bf41d2f5bfee22207038035f4d275c5741575cc9d09f1d774ae9bc79a0e0",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Maya_2015_Original_720p_HD.mp4?htag=26df5cbaedf0e6334250bae0397fdd6ee90c24a81a94cff9ed155004398080d6&etag=1796889637&ztag=fc8f2a90f264e24f20fe503f17af2ca8086e4888c5db16cb707393e36e4e0bff",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Maya_2015_Original_720p_HD_(950_MB).mp4?htag=a59048727b4be01fa16c2f906e2004f0991c88f3d18467cebf508d44793d9153&etag=1796806218&ztag=5ab5360b17e871335c5e20ffa310aef1977e9647ce46f23039877f10703e296b",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Maya_2015_Original_720p_HD_(950_MB).mp4?htag=ed930fd5f1f4ab7d93bd69d5aa4ac59164e62ce84207d1741089ed2267311c4d&etag=1796889640&ztag=2cd2b45ee450676c76f1fbea6190b34b907156822ed8ef27b0b3c2abb88dbe5d",
    "behaviorHints": {
     "notProxy": true
    }

@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD_(3.5_GB).mp4?htag=159d622674dcdecaed4bb158446a98d901f296e9e8c2a0a4a1cb6b43507b2306&etag=1796806116&ztag=c836078fbdeb9b326e3b63116a69a1733a371bf9b0b1e04c64ff435a89dc49e9",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261210%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261210T075922Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=5cb251af8aa9bc5954a558d461e284ffa4b701d54b5c0c850573e39ede7ae009",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261209%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261209T084839Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b6d958e0bc617b10aa650ea4206de0eb5ea7e492b1c8daf16ff22b42769ea451",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Summer_Holidays_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261210%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261210T075925Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=286b136e6feb029f9bfe5b3800c5c6449553c7bd988c89710ecf07aba9287695",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261209%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261209T084845Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0996c6b1ab09781489548ca2b2e0e36232dcf60ec90fef7896113e6d7c255fbe",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261210%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261210T075931Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a281e56d6123b2ff8f4e39c06a7ca11a11b815a9a74031d2d9a816977820dbff",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD_(700_MB).mp4?htag=3889796cc63c28917e2952b1f8c7bdacb5b2815e3a00374e3354fd628e475a06&etag=1796806128&ztag=ab2111b0c28a1c9ac25ff068618baf3b0d37913972c2d36391dd06a4be17f54c",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD_%28700_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Summer_Holidays_2026_Original_720p_HD_%28700_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261210%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261210T075934Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b392fd7165240c79e93cf94adef353c483dba7c811e9d6fb5de27194b68e65a0",
    "behaviorHints": {
     "notProxy": true
    }

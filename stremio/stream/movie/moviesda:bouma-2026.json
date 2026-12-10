@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Bouma_2026_Original_1080p_HD.mp4?htag=c2e737c59877d0e1b32bd705b0ebcaa7ce08d0bb40f7a792bba6fe759b320f06&etag=1796889412&ztag=28370f311488c4c2ce13201776580cadc10a61857701db940681a896925b9cce",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/Bouma_2026_Original_1080p_HD_(3.4_GB).mp4?htag=ea73632d904d0829a7fc96727355fa142b2f9740ae6efccf144f04f3c157669a&etag=1796889415&ztag=5d8262ca830e2604e13eba0cded9856e6fa02e96d5c9b3fd3c891da28986bda0",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Bouma_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Bouma_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261210%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261210T075701Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=79577d7ccf4dbbf0758277f897ddc24d0a3b39b9beda843409c5958b2788035e",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://site.fileraja.click/Bouma_2026_Original_720p_HD.mp4?htag=49a44765569c7cd81c50a2d46af7135814ed2a281c51d7ba8c3dddfde3f97985&etag=1796889424&ztag=67f8302cc001a34b2d8d3f0a01a22ca910293e7af7439d590aea92d9cea291e6",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}
