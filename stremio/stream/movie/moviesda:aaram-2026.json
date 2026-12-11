@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T095659Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=663dbfbaf6db5e375c5a4b2f0b30cc3d39d650d94302994ac2ad5f15f0286544",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Aaram_2026_Original_1080p_HD.mp4?htag=7e6e7938fcf88c03927c84e2255b1dc1b0efaa223d6ad3b4e9248c6864a6b3f2&etag=1796983023&ztag=6a7228685be7ac8f571484e23a74fc99ff559d0d1c7470835cea0b4e0805a2ac",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Aaram_2026_Original_720p_HD_%28850_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_720p_HD_%28850_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T095710Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=75f5dad140eb3702d1e35a9cb7039b518caf10e3447eea78a51fb644ce909477",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Aaram_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T095713Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=cac670ebea79f2362cefd995431628ae0e3a0329bb3953411de4f725fa22f91c",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

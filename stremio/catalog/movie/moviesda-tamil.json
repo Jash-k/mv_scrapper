@@ -1,6 +1,34 @@
 {
  "metas": [
   {
+   "id": "moviesda:law-and-order-2026",
+   "type": "movie",
+   "name": "Law and Order",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:nayyi-navelli-2026",
+   "type": "movie",
+   "name": "Nayyi Navelli",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:aaram-2026",
+   "type": "movie",
+   "name": "Aaram",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:itllu-arjuna-2026",
+   "type": "movie",
+   "name": "Itllu Arjuna",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:dnk-2026",
    "type": "movie",
    "name": "DNK",
@@ -99,13 +127,6 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "moviesda:maya-2015",
-   "type": "movie",
-   "name": "Maya",
-   "poster": "",
-   "releaseInfo": "2015"
-  },
-  {
    "id": "moviesda:konjam-kadhal-konjam-modhal-2025",
    "type": "movie",
    "name": "Konjam Kadhal Konjam Modhal",
@@ -130,27 +151,6 @@
    "id": "moviesda:kombuseevi-2025",
    "type": "movie",
    "name": "Kombuseevi",
-   "poster": "",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "moviesda:ipl-indian-penal-law-2025",
-   "type": "movie",
-   "name": "IPL Indian Penal Law",
-   "poster": "",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "moviesda:tere-ishk-mein-2025",
-   "type": "movie",
-   "name": "Tere Ishk Mein",
-   "poster": "",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "moviesda:mark-2025",
-   "type": "movie",
-   "name": "Mark",
    "poster": "",
    "releaseInfo": "2025"
   }
