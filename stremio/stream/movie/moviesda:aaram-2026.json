@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T095659Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=663dbfbaf6db5e375c5a4b2f0b30cc3d39d650d94302994ac2ad5f15f0286544",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T135926Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=acdc52ba7bda182a6f8de605a716206812695d5fae1b1c61e47d106a599697e1",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Aaram_2026_Original_1080p_HD.mp4?htag=7e6e7938fcf88c03927c84e2255b1dc1b0efaa223d6ad3b4e9248c6864a6b3f2&etag=1796983023&ztag=6a7228685be7ac8f571484e23a74fc99ff559d0d1c7470835cea0b4e0805a2ac",
+   "url": "https://app.kollybytes.xyz/Aaram_2026_Original_1080p_HD.mp4?htag=22c7fe22738f30c97d24cc81d7ee65a3f30f8497664824fb75d6cb9b33392128&etag=1796997571&ztag=476875642fe53834dcd8c7b4767c80f079656ee0267f27cd3c656abd02ece639",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Aaram_2026_Original_720p_HD_%28850_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_720p_HD_%28850_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T095710Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=75f5dad140eb3702d1e35a9cb7039b518caf10e3447eea78a51fb644ce909477",
+   "url": "https://app.kollybytes.xyz/Aaram_2026_Original_720p_HD_(850_MB).mp4?htag=d14a465bbb90e8c6210ee8d1e90aa815b6dddb670db034bd8a60d735cd049d1d&etag=1796997580&ztag=b9dd10e65bd8757d45ed02c497abcd49259f55def375c033ae65eed9c8074fc7",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Aaram_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T095713Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=cac670ebea79f2362cefd995431628ae0e3a0329bb3953411de4f725fa22f91c",
+   "url": "https://app.kollybytes.xyz/Aaram_2026_Original_720p_HD.mp4?htag=7ac182890260dbbe328b65aef48e13f35b80dd9ca23547bc58831723201fd89b&etag=1796997585&ztag=aa5c99d1ce9a10731bd52ef9ce2d58cd2cc3d0201e134250142bb8ff42f36688",
    "behaviorHints": {
     "notProxy": true
    }

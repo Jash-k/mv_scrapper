@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Makkal_Kaavalan_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Makkal_Kaavalan_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T100022Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=cde73af0850c28bcbfe2ed5eebd58bbe5f272ab699b71572bbb7e538d1013bfa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Makkal_Kaavalan_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Makkal_Kaavalan_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T140438Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=77087bd739797d7bf07e50455a80bcf42af0af52352b69d022add0edba2f83d3",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T100030Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=cfe7c0ab8514e9de57aaaadebc45158ba3dbc20b4bb64ca41417875bea0a3999",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T140447Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=afcdfd494269c897fea8d2fe1e42c844efaf3194d56e0a6e0deeb67245b3808e",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=5e93cddf9db5ca7eae2f1475255be856122a70acb50843d399937f1331617544&etag=1796983233&ztag=2548d3960ee63cc9ac05bc1e28ebcff9e63e8d362b1817312144be83dd4c80c4",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Makkal_Kaavalan_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T140453Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=8a9b00fc0701613d575db912d3449dfcc107d07252aa1a19b07249f8604d0b78",
    "behaviorHints": {
     "notProxy": true
    }

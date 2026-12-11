@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Scene_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Scene_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T100312Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=06da83aa4d85d929d842be5452f799f2b7b4eb50f2924df0ab613dbaa8dad617",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Scene_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Scene_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T140911Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=78d5d3e30811083aa8dad3e89d05d881df303646a9afbb89f0635ca6b64a08cb",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Scene_2026_Original_1080p_HD_(3.6_GB).mp4?htag=45c8366c93147e0ce4cfd83514aa04c35242e915399168eef314fcf1a8c09ebd&etag=1796983396&ztag=1604c271113399a3586a2ee1da1328fd2d7744bda22c8f41ccc20821585f78f3",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Scene_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Scene_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T140917Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a5b133633b86cd4e02a60f7998af598db43c69c05ff264b509a9f3cc74dc52d4",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Scene_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Scene_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T100323Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a3913f013fd587405e9150441d94150689840a2761ad7ca476889ca741738448",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Scene_2026_Original_720p_HD_(950_MB).mp4?htag=fc35ddbbf28ebaa5fb0fbb28f49c9184a6673401539539a662c9d16ec5ea1c29&etag=1796998166&ztag=2fd63b907ea652c45b6af455af781e80bc60784bb2bca6b1b2f06b5e45e6a563",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Scene_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Scene_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T100327Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=033e1d2fab87a48f5ab4d7c640d7bcc064b32b931d664a830357e7773a89740f",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Scene_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Scene_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T140932Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=774266d5f75d4b084f9c05d4e1ac3b7782c2b991ada0b00b3c503b355dc09bc7",
    "behaviorHints": {
     "notProxy": true
    }
