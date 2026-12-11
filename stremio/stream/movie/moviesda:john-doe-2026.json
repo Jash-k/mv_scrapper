@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://site.fileraja.click/Moviesda.Mobi_-_John_Doe_2026_Original_1080p_HD_(2.5_GB).mp4?htag=62be5a04ed562fd7777234dec67a212e38a8609af063dbd1d93289933270ca64&etag=1796954298&ztag=d0a4a504cc0920b190a082b36f8ded0d0bad4037aeb433c70e82fa88634cc1dd",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_John_Doe_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_John_Doe_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T015822Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=83ccee36eb0f446eb12a5537d7695cd58a50dce974af4c78c95d816d7afdeee5",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_John_Doe_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_John_Doe_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T015829Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=75345e7b8e468ef0d8337ff4532197f725b91a054b8dc82e51af0bcec7dbc87f",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_John_Doe_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_John_Doe_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T015833Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=9bbfb9eb0d3602f726c8e7184795ff0663257bc677d3e4be255572e9935c805a",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

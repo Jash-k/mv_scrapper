@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Bhogi_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Bhogi_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T015843Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ea9a690108d58393a765c5f32610f43f064acd017d4fc7e3eb62dca33ec0efc0",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Bhogi_2026_Original_1080p_HD.mp4?htag=3f50a6754534e453ef8a03a4c0e92bd6a3ade39ddf902d1a1bd226bc5fb2e86f&etag=1796954327&ztag=51b922f861994989c29b3442497e5f3a7511c375fc29da04e7b21fb377e7857e",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Bhogi_2026_Original_720p_HD.mp4?htag=9f76ef5f0f90ada54ac3023f62e93c3dbe39a542fca23f89ffb8124c47c34abe&etag=1796954333&ztag=2ac2853a37f0419c05ba86233c711c978a326cafeb4e7075eb79ce38c0465ebb",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Bhogi_2026_Original_720p_HD_(950_MB).mp4?htag=7dbb13a2efd17ea445028b87654004c218ed66106026f4aa5e82bffa478a631d&etag=1796954336&ztag=cd5315f0358fe95f76f20d51cdd03490c2eb9fafd7dba9fea3db67e950d75fe9",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

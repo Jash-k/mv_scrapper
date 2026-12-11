@@ -1,6 +1,34 @@
 {
  "metas": [
   {
+   "id": "moviesda:dnk-2026",
+   "type": "movie",
+   "name": "DNK",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:niram-2026",
+   "type": "movie",
+   "name": "Niram",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:john-doe-2026",
+   "type": "movie",
+   "name": "John Doe",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:bhogi-2026",
+   "type": "movie",
+   "name": "Bhogi",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:bouma-2026",
    "type": "movie",
    "name": "Bouma",
@@ -36,16 +64,16 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "moviesda:modern-missamma-2026",
+   "id": "moviesda:mookuthi-amman-2-2026",
    "type": "movie",
-   "name": "Modern Missamma",
+   "name": "Mookuthi Amman 2",
    "poster": "",
    "releaseInfo": "2026"
   },
   {
-   "id": "moviesda:mookuthi-amman-2-2026",
+   "id": "moviesda:modern-missamma-2026",
    "type": "movie",
-   "name": "Mookuthi Amman 2",
+   "name": "Modern Missamma",
    "poster": "",
    "releaseInfo": "2026"
   },
@@ -76,27 +104,6 @@
    "name": "Maya",
    "poster": "",
    "releaseInfo": "2015"
-  },
-  {
-   "id": "moviesda:hanuman-ansh-2026",
-   "type": "movie",
-   "name": "Hanuman Ansh",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:enemy-of-the-smuggler-2026",
-   "type": "movie",
-   "name": "Enemy of the Smuggler",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:aadarsha-kutumbam-2026",
-   "type": "movie",
-   "name": "Aadarsha Kutumbam",
-   "poster": "",
-   "releaseInfo": "2026"
   },
   {
    "id": "moviesda:konjam-kadhal-konjam-modhal-2025",
@@ -144,13 +151,6 @@
    "id": "moviesda:mark-2025",
    "type": "movie",
    "name": "Mark",
-   "poster": "",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "moviesda:sirai-2025",
-   "type": "movie",
-   "name": "Sirai",
    "poster": "",
    "releaseInfo": "2025"
   }
