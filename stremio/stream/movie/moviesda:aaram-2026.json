@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261211%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261211T135926Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=acdc52ba7bda182a6f8de605a716206812695d5fae1b1c61e47d106a599697e1",
+   "url": "https://site.fileraja.click/Aaram_2026_Original_1080p_HD_(3.5_GB).mp4?htag=928bec3d4d7da718b9a929a3605c9a4c7d9a0b29bc547b6b570baf64bf61ab8c&etag=1797279565&ztag=8c8fa5eb2706768d9811f5a42e0412f2b1ef6ef70000d3b4dcc99840108673dc",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Aaram_2026_Original_1080p_HD.mp4?htag=22c7fe22738f30c97d24cc81d7ee65a3f30f8497664824fb75d6cb9b33392128&etag=1796997571&ztag=476875642fe53834dcd8c7b4767c80f079656ee0267f27cd3c656abd02ece639",
+   "url": "https://site.fileraja.click/Aaram_2026_Original_1080p_HD.mp4?htag=e5c5454ad102df09dec4ce4a7dc7efca313e398a0cec018b7a3ea81eaa60a553&etag=1797279570&ztag=2ee35de079c2f6704b5a5df5dd209a7d53278daaf80ba274e98f4bd210c7d2ad",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Aaram_2026_Original_720p_HD_(850_MB).mp4?htag=d14a465bbb90e8c6210ee8d1e90aa815b6dddb670db034bd8a60d735cd049d1d&etag=1796997580&ztag=b9dd10e65bd8757d45ed02c497abcd49259f55def375c033ae65eed9c8074fc7",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Aaram_2026_Original_720p_HD_%28850_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_720p_HD_%28850_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261214%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261214T201939Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=36894470813eb17c311bec053499085c471d56940637fd93ecc530395406a457",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Aaram_2026_Original_720p_HD.mp4?htag=7ac182890260dbbe328b65aef48e13f35b80dd9ca23547bc58831723201fd89b&etag=1796997585&ztag=aa5c99d1ce9a10731bd52ef9ce2d58cd2cc3d0201e134250142bb8ff42f36688",
+   "url": "https://site.fileraja.click/Aaram_2026_Original_720p_HD.mp4?htag=6b1d852a679b6d05de9a30bd980f27250b4e095692676e3e53410dc50e928534&etag=1797279585&ztag=4ac4f0cff56dcb7c47f1e6af7cf62f2ba0c5d6e2f6137f411bd3487f2718ea64",
    "behaviorHints": {
     "notProxy": true
    }

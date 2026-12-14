@@ -1,0 +1,25 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Bachelor_Party_Deux_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Bachelor_Party_Deux_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261214%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261214T201621Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=491ccc75d8dcdc5b9c62854f0b492017c7a4b6b0d3023a4860f95f833f10c45e",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Bachelor_Party_Deux_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Bachelor_Party_Deux_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261214%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261214T201631Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=70092c224b1f9cb45c7b733ea388fde6162b2e0484461c30b6f2e3b3556a167b",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Bachelor_Party_Deux_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=53958da29a498b533397e9ae5780ae3b51b636a44c60ee943687cfef4433cc6e&etag=1797279398&ztag=47a592f99cfb8cb0cf7add393f634ee31eaa2b82be40ab80473d65fac92f48a8",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

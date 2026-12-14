@@ -1,6 +1,27 @@
 {
  "metas": [
   {
+   "id": "moviesda:bachelor-party-deux-2026",
+   "type": "movie",
+   "name": "Bachelor Party Deux",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:om-operation-mole-2026",
+   "type": "movie",
+   "name": "OM Operation Mole",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:appa-kutty-2026",
+   "type": "movie",
+   "name": "Appa Kutty",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:law-and-order-2026",
    "type": "movie",
    "name": "Law and Order",
@@ -36,6 +57,13 @@
    "releaseInfo": "2026"
   },
   {
+   "id": "moviesda:bhogi-2026",
+   "type": "movie",
+   "name": "Bhogi",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:niram-2026",
    "type": "movie",
    "name": "Niram",
@@ -46,13 +74,6 @@
    "id": "moviesda:john-doe-2026",
    "type": "movie",
    "name": "John Doe",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:bhogi-2026",
-   "type": "movie",
-   "name": "Bhogi",
    "poster": "",
    "releaseInfo": "2026"
   },
@@ -106,27 +127,6 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "moviesda:summer-holidays-2026",
-   "type": "movie",
-   "name": "Summer Holidays",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:black-gold-2026",
-   "type": "movie",
-   "name": "Black Gold",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:scene-2026",
-   "type": "movie",
-   "name": "Scene",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "moviesda:konjam-kadhal-konjam-modhal-2025",
    "type": "movie",
    "name": "Konjam Kadhal Konjam Modhal",
@@ -144,13 +144,6 @@
    "id": "moviesda:sabdham-2025",
    "type": "movie",
    "name": "Sabdham",
-   "poster": "",
-   "releaseInfo": "2025"
-  },
-  {
-   "id": "moviesda:kombuseevi-2025",
-   "type": "movie",
-   "name": "Kombuseevi",
    "poster": "",
    "releaseInfo": "2025"
   }
