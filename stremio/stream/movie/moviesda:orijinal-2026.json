@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Orijinal_2026_Original_1080p_HD_%282.4_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Orijinal_2026_Original_1080p_HD_%282.4_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T144941Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d8598fcaaefa06035cd3a7a0ad3d5c990e38a17bc012031626241e1d28839b05",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Orijinal_2026_Original_1080p_HD_%282.4_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Orijinal_2026_Original_1080p_HD_%282.4_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T201400Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0ca052d8c20b6b7008d74e966d6f853efb4bb63d4330bbabf96c04199362590a",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/Moviesda.Mobi_-_Orijinal_2026_Original_720p_HD.mp4?htag=4d02897471e54c608b24dc52dcaf4385ad2f90d6cd64a9f6dd48624dad5311cc&etag=1797518994&ztag=53c73a9807b541bd0ddf1ebb582806fce234e421b7c9e60cbe1bcd546ee0436c",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Orijinal_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Orijinal_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T201409Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a31c703dd04e20ff00911d03c72bc31ad6dba3de209b5c34dce779dcef6b363d",
    "behaviorHints": {
     "notProxy": true
    }
