@@ -1,6 +1,27 @@
 {
  "metas": [
   {
+   "id": "moviesda:chor-nikal-ke-bhaga-2-2026",
+   "type": "movie",
+   "name": "Chor Nikal Ke Bhaga 2",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:ramayana-2026",
+   "type": "movie",
+   "name": "Ramayana",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:ene-repeat-2026",
+   "type": "movie",
+   "name": "ENE Repeat",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:orijinal-2026",
    "type": "movie",
    "name": "Orijinal",
@@ -99,34 +120,6 @@
    "releaseInfo": "2026"
   },
   {
-   "id": "moviesda:singgaramm-2026",
-   "type": "movie",
-   "name": "Singgaramm",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:makkal-kaavalan-2026",
-   "type": "movie",
-   "name": "Makkal Kaavalan",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:once-more-2026",
-   "type": "movie",
-   "name": "Once More",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:secret-soldier-2026",
-   "type": "movie",
-   "name": "Secret Soldier",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
    "id": "moviesda:konjam-kadhal-konjam-modhal-2025",
    "type": "movie",
    "name": "Konjam Kadhal Konjam Modhal",
@@ -144,6 +137,20 @@
    "id": "moviesda:sabdham-2025",
    "type": "movie",
    "name": "Sabdham",
+   "poster": "",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "moviesda:kombuseevi-2025",
+   "type": "movie",
+   "name": "Kombuseevi",
+   "poster": "",
+   "releaseInfo": "2025"
+  },
+  {
+   "id": "moviesda:ipl-indian-penal-law-2025",
+   "type": "movie",
+   "name": "IPL Indian Penal Law",
    "poster": "",
    "releaseInfo": "2025"
   }

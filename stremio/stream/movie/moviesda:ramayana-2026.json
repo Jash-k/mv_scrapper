@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Ramayana_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Ramayana_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T144751Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=fe67caa616fe94303ae2ff8dd91eaca4f62bf14b16380b89a408c54817a8e47c",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Ramayana_2026_Original_1080p_HD_%284.9_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Ramayana_2026_Original_1080p_HD_%284.9_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T144759Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d421557e3a0cd716c879ef5536a13b337ac687e68212dfee046e5e2c5c77cc25",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Ramayana_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Ramayana_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T144814Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=858779549bb9129126f8f0d4140d21ca82e8574ec5ea888017ed37d3bb3f4739",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Ramayana_2026_Original_720p_HD.mp4?htag=633914390416c3760de784d12f9962c7284d36845d9d3721300d0bc7979f4bd2&etag=1797518902&ztag=de5b7f6d884c67315d226aaa7a3f55db8b2170b03313978f80859daab607e1ae",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

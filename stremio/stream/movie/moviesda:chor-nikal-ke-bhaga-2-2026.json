@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Chor_Nikal_Ke_Bhaga_2_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Chor_Nikal_Ke_Bhaga_2_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T144658Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=9aa7468a5405479efcc215d579a956e2cf91d15bdfcee9b6d07ddb31398fe431",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Chor_Nikal_Ke_Bhaga_2_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Chor_Nikal_Ke_Bhaga_2_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T144706Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=9358d30e6c65e787eaa8458dd4b58f3dafc4416eb4c88ad93565a2519ab416a5",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Chor_Nikal_Ke_Bhaga_2_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Chor_Nikal_Ke_Bhaga_2_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T144719Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0239699cb94900b6a2e25b9ee2b07ef9ef5d5c29a00aabd9e897dd281eb787c1",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Chor_Nikal_Ke_Bhaga_2_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Chor_Nikal_Ke_Bhaga_2_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T144725Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=8d9bd8872fe57097d791060f3d3bb84c1e282503e8ec51ca7ecbf316b009c3f7",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

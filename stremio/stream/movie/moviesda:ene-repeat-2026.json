@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD_%284.0_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD_%284.0_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261217%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261217T144848Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=87d6f226e26fdc33c9c89ac83bbd563ea4647793f9a16ed7f3fbf237684ed501",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD.mp4?htag=a3e1a5a044683172f84e2463e1012d36d00dc39b631e12537634b8274e4fa0a9&etag=1797518935&ztag=a9e7b86d675beea1ac3428a8a88e98eca08b8887e5ada7ff442a79cb4eb63048",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD.mp4?htag=43c6f09460d60f15b228aa4a57e00ef8e04f428c529de3b0d678ea2c11734a08&etag=1797518948&ztag=48ca0aa1aeacaba4fca61502d380ac0bb5835558b28d3ecc2a44cd13937e53d9",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD_(950_MB).mp4?htag=1340ba15d3627910ed96643d7d15eceb5c49c744bc73c84a98e00d09371404ec&etag=1797518955&ztag=1e64600c336bc2b7acc08ca926b77051eb10833e25150fa5d4b9db0dbd2dab8a",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}
