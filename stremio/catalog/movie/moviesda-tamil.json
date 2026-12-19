@@ -1,6 +1,27 @@
 {
  "metas": [
   {
+   "id": "moviesda:love-bite-2026",
+   "type": "movie",
+   "name": "Love Bite",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:killer-2026",
+   "type": "movie",
+   "name": "Killer",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:flag-2026",
+   "type": "movie",
+   "name": "Flag",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:melcow-pondicherry-2026",
    "type": "movie",
    "name": "Melcow Pondicherry",
@@ -95,27 +116,6 @@
    "id": "moviesda:itllu-arjuna-2026",
    "type": "movie",
    "name": "Itllu Arjuna",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:dnk-2026",
-   "type": "movie",
-   "name": "DNK",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:bhogi-2026",
-   "type": "movie",
-   "name": "Bhogi",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:niram-2026",
-   "type": "movie",
-   "name": "Niram",
    "poster": "",
    "releaseInfo": "2026"
   },

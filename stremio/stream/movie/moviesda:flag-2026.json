@@ -1,0 +1,18 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261219%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261219T122733Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=7425bb4690163b703f0460468ae305ad2f064698269df68d4911e5123238e71d",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://site.fileraja.click/Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4?htag=69f14c7996c8973dfdb7cb392085781ac7d528817862e40bf361ed114b58ef1d&etag=1797683261&ztag=3f379c81ede8c87b1c800c5d59072cee2e28781887801a2351227de134928e9c",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}
