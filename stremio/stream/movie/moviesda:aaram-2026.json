@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261219%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261219T123411Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=72689f44a1acdcc04241ca9e7c3e964007fa9de47ffc2b15a91ac91e4c3723c9",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261219%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261219T162938Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=e74136e427b621e1fd2715c3a8292c55872193f7003c49bc47b35eed9425973c",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Aaram_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261219%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261219T123416Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=99f6794bf8de1c088522a12ce380684252d345cf0d31b58958d7898980408884",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Aaram_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261219%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261219T162944Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=500e296a9673af1fffa76f1cff636416eda10bd8839e3411a4d84682591ad47a",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Aaram_2026_Original_720p_HD_(850_MB).mp4?htag=f3de9a1007f83997306846a4876293ef812705a2b2603cb12177612c6b398ea8&etag=1797683665&ztag=50a6f0ea2a64a6850b11fff3e1e6f85ac8206963173fd7c98401c2c58cf7389b",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Aaram_2026_Original_720p_HD_%28850_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_720p_HD_%28850_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261219%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261219T162956Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d58e7d2eb03edee2a9b93f6c6e305ec7a1870a3e5103349597bdeca316393318",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Aaram_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Aaram_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261219%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261219T123429Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a5b0dc0396fe4950570921cdd3e97879c8b4fdad239d928cbe34c485a10fdd49",
+   "url": "https://web.skyvault-assets.xyz/Aaram_2026_Original_720p_HD.mp4?htag=9120d3cd617ea1cbe7dbcefcb0922bb4964b31b74d63d1441c99c3097661dd6c&etag=1797697802&ztag=fb3ce58982af9a6f1284fa8da1ba2fd25a9c3e8f2911b59f6ce3b748e3921fdf",
    "behaviorHints": {
     "notProxy": true
    }
