@@ -1,0 +1,18 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261220%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261220T095112Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2aa7e92b02a3da69effef0079438274dbcaf24fd1bd554a522de96bba37ea711",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Pulli_2023_Original_720p_HD.mp4?htag=06821db03c05736443faeb46a7407a7ddb9682808cfe5cc28595c3c80c0b713e&etag=1797760284&ztag=4d9edb69139ffbe87d748884fa530378ffe3cd9b1feeadec2884243c83005d68",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

@@ -1,6 +1,13 @@
 {
  "metas": [
   {
+   "id": "moviesda:pulli-2023",
+   "type": "movie",
+   "name": "Pulli",
+   "poster": "",
+   "releaseInfo": "2023"
+  },
+  {
    "id": "moviesda:love-bite-2026",
    "type": "movie",
    "name": "Love Bite",
@@ -109,13 +116,6 @@
    "id": "moviesda:aaram-2026",
    "type": "movie",
    "name": "Aaram",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:itllu-arjuna-2026",
-   "type": "movie",
-   "name": "Itllu Arjuna",
    "poster": "",
    "releaseInfo": "2026"
   },

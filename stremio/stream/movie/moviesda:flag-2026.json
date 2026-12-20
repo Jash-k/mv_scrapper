@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_(3.6_GB).mp4?htag=b72f93905ec6717e8d0530052635d87327df3d6742ee37102efce5d61cae3fb4&etag=1797697228&ztag=60c84f22b370e994c8087627ae836a0429b63f0cc381b9e1a5d15ae6e651758b",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261220%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261220T095255Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=610692571423a5d1e05d2d3cb76c1a995a3f85829c13cabda0ec5b179bcb3bf3",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4?htag=3f4b12c3cf2735fe71710e4f0aabb9bf40c36f9f4ef70b5614ebba6271107d5d&etag=1797697240&ztag=3b32030f64a007a64237656b288c4f5d247d864515154cc469d4adbd7a2f87c9",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261220%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261220T095305Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d453a6e1bafebf2cb22dc25661b073e6757739f3ba35a0ec2cc02314785d5903",
    "behaviorHints": {
     "notProxy": true
    }

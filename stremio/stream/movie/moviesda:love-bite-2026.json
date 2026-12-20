@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4?htag=937db10973cf01838a608b0d5a987ba0e5bc293c663ec4292bd103d3a74651e3&etag=1797697158&ztag=304207360e87a7bc63ca7c0264c4060fb6731f8e17fea3e955571fd5c8cb95a3",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261220%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261220T095145Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=e6830c2bc33b8805a172d894b37f35e7986be47e5805cb9567e76e62d24a313e",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/Love_Bite_2026_HQ_PreDVD_720p_HD.mp4?htag=365515f3716509abd81a118b8173a98d71748cd4a2332a31852a4fc301d890c8&etag=1797697169&ztag=02144867c6d22d6d64782eadd52c2eefd1a87dca934617b13ce13d632f363398",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261220%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261220T095156Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=8f4ca71c379d017af89173d7ed0c12cc15eb8fe3fa7d892e6d80918e348d8114",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261219%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261219T161935Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=e38616b2c3710bad20df41babec70688abf87fc711804145167a801e9f82286e",
+   "url": "https://site.fileraja.click/Love_Bite_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=e81693fcdcfc2f2c7e86181ced8bd1a9190f67100a24cd1762e87d4b88621238&etag=1797760322&ztag=f4a4284536af312178096daaf7bbc20945f04aa973bf6d4235e9ba3753905362",
    "behaviorHints": {
     "notProxy": true
    }
