@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_%282.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_%282.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T032113Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=1a1b99ef170d609f5d2116c856be4f037fef5831f7bfdcb79287a2d9091341dd",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_%282.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_%282.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T112610Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d3f645501d4c6aa6a3a3f495d87bcddb6116c2df845abf71d477996f0f3f07ce",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Killer_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Killer_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T032123Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=37a6eb6552494d55ac97b5e612642b2c873d7acfee766ba810b37268430b4a99",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Killer_2026_Original_720p_HD.mp4?htag=3836f26b72cd2e19810231c1017c62dc24a730c55227e2ca72007aacbef29e74&etag=1797852381&ztag=8593385a355324d42536ad71803c7f3983510edc5bb44ad23367b758b811a3ae",
    "behaviorHints": {
     "notProxy": true
    }

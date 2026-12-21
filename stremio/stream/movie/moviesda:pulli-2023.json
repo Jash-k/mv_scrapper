@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Pulli_2023_Original_1080p_HD_(2.2_GB).mp4?htag=5b6cc3fd85f0569160297e17faba0dd39cf072857413530e63ed90a6ae302888&etag=1797823213&ztag=a20a316c7be7ce5ce1732d010168f4c0e5cf136ab50d2305e3d31177d3a65b4e",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T112502Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=964278328f5f12336f8bf90cbe27cc0576701c1ff295d3215bb80fada97c8d27",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Pulli_2023_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T032023Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=f92de40725abbe7301df65d0245d60d2a571ff9cb1f1632fb1ce96654d130bc6",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Pulli_2023_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T112513Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=5ba4f7e72de1d9bee7b89ed1049e049a6a80b16142650164374b02ce23f58b5e",
    "behaviorHints": {
     "notProxy": true
    }
