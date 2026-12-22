@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T045834Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=1733ad436de07f911508de08a1269c393d466b540c2e55443eef2b8c67cb9757",
+   "url": "https://app.kollybytes.xyz/Pulli_2023_Original_1080p_HD_(2.2_GB).mp4?htag=99ef91f539e21d3d9b5d073ac44d9fbc2fa7921100cbf6cb4204bd3fa0a84ed4&etag=1797953287&ztag=0cfbe009b913fd4185379d6a0759ff2782eb3a6dbb816f2be289735f2b382bea",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Pulli_2023_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T045842Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0769c89289c1e7b64f6883ae5284acc703e6c448bdfb1d8e903fcdfc63ba0207",
+   "url": "https://web.skyvault-assets.xyz/Pulli_2023_Original_720p_HD.mp4?htag=07b806c2d8b4ce2e9006f45e799132c6840bd90e2a478fe94336436c3bd9f30b&etag=1797953298&ztag=73caca5783ea17cd459de2ac851bcc805eb91132e1ed0460acda3e8a54dce9d3",
    "behaviorHints": {
     "notProxy": true
    }

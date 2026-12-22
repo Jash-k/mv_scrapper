@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_%282.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_%282.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T045916Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ea4e443972611ff5e1c1f91cf0b33b9e8c7e186c03d13571dfb2e66138978f87",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_(2.5_GB).mp4?htag=3440a7d789829730c77d69571d4bc74a5e0864169358d812c4c5e4d1fc091152&etag=1797953358&ztag=f40e6897f3dfdf157deaef6126dcb3c5b04f55202ae9f60dc8026e3dd0699edb",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Killer_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Killer_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T045923Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=8c8ae78ea439416267c66ff1bb944022feb197ad514528b88befc7895738a9d0",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Killer_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Killer_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T152929Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=6ea3b09000eda597ee48ed9d8ea228910223621356720e30f80e2f6a46191d15",
    "behaviorHints": {
     "notProxy": true
    }
