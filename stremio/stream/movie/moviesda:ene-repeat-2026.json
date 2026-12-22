@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD_%284.0_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD_%284.0_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T113130Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=aaf22903f0e65c5319724886727f55c5757407e5d35c1b7afdf8ace5c26180b4",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD_%284.0_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD_%284.0_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T050236Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=72bf1a24c8f68a3244da04284bb184734f077a0eb138721f5f7c9784fa560c2f",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T113135Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=700193051f0aa22c2343ca3c92f94c3f589b577b7a8118afadd8f1cc95904037",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_ENE_Repeat_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T050240Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=409fb9b519097fddcdc9ce122fdc6984e4db163d96b669409bb69d11cfc5dd77",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T113146Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=984817b9210ce7ca79836e0ea92fe91a54cdbaf0e3b8a67972b008b8e2717482",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T050247Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=561b2c2fc37a9327f5111d70704b12c1cca26ed82706bf237fb16aad7d49b3ba",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T113152Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=e09e70128646b24cb22e270ab87258f04c15df5cd020f22b7b1202ff38af179a",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_ENE_Repeat_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T050251Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ebcf88a8136398d75fb9e55f082dd51d83263f656858899273b2c9c9b19e75eb",
    "behaviorHints": {
     "notProxy": true
    }

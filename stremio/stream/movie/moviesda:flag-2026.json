@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T112640Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b5a0aa7ee816858347ace592b75bffbb03c608fa782576c1e257c9995602648d",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T045935Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=5ce3568fe8dd3ffb958cc760470d44c43f852eaaf598b08b2fa2f04f1c096406",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4?htag=67c34bf8efc5f9e4f6a19ae26e758f7b48b694d64eac3d4fb4ffb81bcdd43d05&etag=1797852411&ztag=516c8a3b3778aa7999f4febdd55cea3a5ec5c42ac46cc1da881110d3e891b7f8",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T045942Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d38b3c411be76fc7de28dcc3f2cfb8b91265206aefad0004255bf449fb5b51fd",
    "behaviorHints": {
     "notProxy": true
    }
