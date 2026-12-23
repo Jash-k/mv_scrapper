@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-23T20:19:33.750Z",
-  "timestamp": 1798057173750,
-  "durationSeconds": 384,
+  "updatedAt": "2026-12-23T20:50:10.407Z",
+  "timestamp": 1798059010407,
+  "durationSeconds": 417,
   "totalMovies": 296,
-  "totalMagnets": 1164,
+  "totalMagnets": 1173,
   "predvdMoviesCount": 18,
   "allowedQualities": [
     "720p",
