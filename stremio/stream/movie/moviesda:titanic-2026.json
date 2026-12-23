@@ -1,0 +1,11 @@
+{
+ "streams": [
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Titanic_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Titanic_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261223%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261223T210414Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=d1aa1e0badf9d3c0a9dcb28cc1842e9547bbc53fa1fb35bdad27b4dab496a73f",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://site.fileraja.click/Pulli_2023_Original_1080p_HD_(2.2_GB).mp4?htag=358d734ad3cd73b5ba4a7aec78910c5a9715f2c7bee9e2d11540e091ea8e3be8&etag=1798039442&ztag=2bcc28b8911fff1393c8f1f45c4d85e85fd39ff7e80cfe53e36c28a6a315a2e4",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261223%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261223T205939Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0de7fa51bb0eb613b8842c666c1a0f55c1fd4a2e6a051d454c9d61009c7dbe65",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Pulli_2023_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261223%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261223T152413Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a655151e02ceff36a69bb7d8381327f9778aa1aaa3e666aac2ea696f12d1f4dc",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Pulli_2023_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261223%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261223T205948Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=c6c33b917bb16f8137190e80843dfb9e959e09f0b304df5bb90e0935143c9c9e",
    "behaviorHints": {
     "notProxy": true
    }
