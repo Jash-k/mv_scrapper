@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261222%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261222T152840Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=3b331864165589b6ad2bbdd9b189e0efc5ffd5dfb106c14b0984252ec1987bb6",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261223%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261223T073954Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0e4e1896ccc1157cb1a991412e6cae6751c0ef7efcc92b21ccf6dfda3fdf3052",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/Love_Bite_2026_HQ_PreDVD_720p_HD.mp4?htag=d078c25f68dd4d741d85f8608aa49efaa66e9b8f738c3e34ae401f2b2f487c5c&etag=1797953331&ztag=58a578c73d63ba70640c7c8fff124bb56fc85f939e4325b1653d367e795685c7",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261223%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261223T074001Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=628c51bfe9a37728bd4fd3a5e66b2376e0823a887e04e62eb5c0742bb396b623",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Love_Bite_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=3f59629127d751ba5c6345c6765ab2bef5f435dfee822e37de11f74f1f77b046&etag=1797953337&ztag=bb6675285e2c04544555dafdf6352b148ba737d61427b086910a7518f855342a",
+   "url": "https://site.fileraja.click/Love_Bite_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=f139c87e06df3d5573e88c21c83ace6066e942cae6a447e36ff809f9a2509332&etag=1798011605&ztag=b9adef67a46c1b70f37f443b5fb3e26a81aa02b04e6c62e3c9d554c1b845e671",
    "behaviorHints": {
     "notProxy": true
    }
