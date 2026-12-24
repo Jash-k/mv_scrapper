@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Chitukurinji_2026_Original_1080p_HD_(3.5_GB).mp4?htag=9cf5ac748b4ecfcf229f9afacee8f3dfa503fd36d798ad2b35eb66ffdd14af56&etag=1798119974&ztag=68be3eb57299dc7ea51531c12ec2fc50895153c4fab3a75d42008f0ca7ff3334",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Chitukurinji_2026_Original_1080p_HD.mp4?htag=1957f5d2af97c31aaabce3160e57eda4dd7ec8628ed325eafd9dbf65a8bd4b91&etag=1798119980&ztag=251b8e07811ec04b6c0be9ca2dee57f53b2312fc24837591a9a5e1b568f41d45",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Chitukurinji_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Chitukurinji_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T134632Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=692a037fa79fc78b69646280bdbbf4ca1a7181b0467168cadd69be03415f42b2",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Chitukurinji_2026_Original_720p_HD_%28800_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Chitukurinji_2026_Original_720p_HD_%28800_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T134639Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=36d0a6b72e35168d9eb52b88895d585d04f8a4376f1619a37d867d52d7c7848f",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

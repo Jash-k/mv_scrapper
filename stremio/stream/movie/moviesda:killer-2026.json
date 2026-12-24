@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_(2.5_GB).mp4?htag=f5dede611efc9792b1c2a0455d9625e2099a25b1eba19b178ecc095db7d4b630&etag=1798098074&ztag=9578a4fa82bf20f8f591d0b114c655b22ad68f0c07d49a65785360d61f2c679e",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_%282.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Killer_2026_Original_1080p_HD_%282.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T134156Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0132d4c89253a9c8dcef3647fa6db1c3977aa582c558b17681432d2e4cc7ff1f",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Killer_2026_Original_720p_HD.mp4?htag=8eb4630688e55eb9997b8094422329c024084bf85c4123ebd87ef50114ffa882&etag=1798098083&ztag=9d01c439e17df6407e1bf0afdc26a0f71b6ed3e14fc1a93b9dec46cbcd4fc52f",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_Killer_2026_Original_720p_HD.mp4?htag=0b0e1de4ffa799018c0919554221701d1c4df2bc22d5cc55df95c57363c843eb&etag=1798119727&ztag=9d63e5031c9d2409dc2c130f9dea168c23665848f91c52fe9643cfafdae2ba49",
    "behaviorHints": {
     "notProxy": true
    }

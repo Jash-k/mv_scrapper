@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Udumbanchola_Vision_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Udumbanchola_Vision_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T074427Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2ea6fe37fe43792e2d1522ac2c4c6caf360d8f64519a61bb13cc8ad77a837ab1",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Udumbanchola_Vision_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Udumbanchola_Vision_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T134701Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=617c3d555dbf2adba805624e2575ab902457e90719296a08199b912e0a7ff3d5",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Udumbanchola_Vision_2026_Original_1080p_HD.mp4?htag=392ebe487d58e9a760802e97f2118ec6006973a38cf03f6b599d042d38eaa4eb&etag=1798098273&ztag=1e6073aa7962f7032d331bdcf1f39d226b1da7cd5d9a237ca5a1cd04a052085e",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Udumbanchola_Vision_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Udumbanchola_Vision_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T134708Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=6eec96c6dbd7ad3a9f7e80fa480cdaeb3d9a5b468e052792bd504c2b6682f732",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Udumbanchola_Vision_2026_Original_720p_HD_(950_MB).mp4?htag=2ceb5551d9fae8963bb2081b411204bb755bd8e2701230eb9baac9ffc7ef0792&etag=1798098281&ztag=9b0776bcb0ad3e27d72c17668ab6a79186f073f26f9809b91914f588bed6908d",
+   "url": "https://web.skyvault-assets.xyz/Udumbanchola_Vision_2026_Original_720p_HD_(950_MB).mp4?htag=0c2e30862e4bc59033f879c238c1c8dad5f0c9d207a4144def78c6fbbf11a1a9&etag=1798120040&ztag=29614e0e0632348e0b883687e3b124fb08f2ed5a66531510f5cb06333ecfd0ed",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Udumbanchola_Vision_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Udumbanchola_Vision_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T074446Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=93d6754cc35ff900d7d8deb57bf5794efcdcd064c9f412300b2ff2773df2ee44",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Udumbanchola_Vision_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Udumbanchola_Vision_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T134726Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=fe1dabc217114ff647379f0ddb6abb5baf1ee7a69916d434cb45e698c9af4292",
    "behaviorHints": {
     "notProxy": true
    }
