@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T194051Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=47741507a88009921b2271eec2065002d051ab369b2f08aacf21415df069f8a2",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T205854Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=8f533bcaa411e6f6f2df37ec4b838e8c4983a659ad9fc765b08ddfa706514afe",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T194059Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=104359fc6036c8e2cfc7f8ece9e3870f445151f2b3582e7099d622614702e41c",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T205906Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=f375d1f4ec665b41b53f09fbeccfa9f09b582dc4f8ecbf371c25f8236efb19fc",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T194103Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=07adacdaa7f420cc394058fc9651a305c6174ac986260e12290e3c8b1df1f35b",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Love_Bite_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Love_Bite_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T205913Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=e1819f1e670c9ea521ed27bb7e85641b2af7f8348f2c90c8e937687f78742533",
    "behaviorHints": {
     "notProxy": true
    }
