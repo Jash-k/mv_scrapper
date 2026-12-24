@@ -2,21 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_GOAT_2026_Original_1080p_HD.mp4?htag=b6a39f7ade1c2b5aca30f17ae7b03e83e81605c1fc550478a15242f13ee3cb35&etag=1798059824&ztag=220a93e9df1147413cc0b2d1eda76f00cde42a64e107f275d7bb31415044bf2a",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_GOAT_2026_Original_1080p_HD_(2.9_GB).mp4?htag=164c9357d2ba8f4d79adcd9ec0f58df72ddc42275fdfedd7cdea63dc6b32ddf2&etag=1798098341&ztag=d889c1d027e36ac8e92fc9c61c927546e04eb67c0a8cd572caee7e2207ad6637",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_GOAT_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_GOAT_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T074546Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=4f3530db1380387ebe97c46274773b7ba4c79233e8ceff5842f213ae6971ed2c",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/Moviesda.Mobi_-_GOAT_2026_Original_720p_HD.mp4?htag=1bfb8aad239f52914192ffb2fd4f88094c6410aac3c75997e6da913b7f9bc5a2&etag=1798059833&ztag=0558d825552a4be39e2f3878518484f32f7827ed960b7b9b51456ef968c2ccc5",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Moviesda.Mobi_-_GOAT_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_GOAT_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T074555Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=8262f0505cc4134dba8e7478f6e9f61f27f96eff0609d085fa46a6a04f46c4d5",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/Moviesda.Mobi_-_GOAT_2026_Original_720p_HD_(850_MB).mp4?htag=b0b07f716c07c741ec38c4898de3552793bc9dca1268f9ec03fea5d52b90761f&etag=1798059838&ztag=0054a4e007238f8906f64e584799f62af9ad8f21a3ec1d327eb00cb086057d29",
+   "url": "https://app.kollybytes.xyz/Moviesda.Mobi_-_GOAT_2026_Original_720p_HD_(850_MB).mp4?htag=f38001d7ec658061ddc329e80cf4d40b76b51b5c90c56d05a617daa79e81ffcf&etag=1798098360&ztag=8d0d63b506126ce7a057564ed786e6998f89117dc8be0884ba395972d5d36bda",
    "behaviorHints": {
     "notProxy": true
    }

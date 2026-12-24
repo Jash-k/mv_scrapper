@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261223%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261223T205939Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0de7fa51bb0eb613b8842c666c1a0f55c1fd4a2e6a051d454c9d61009c7dbe65",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_1080p_HD_%282.2_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T074018Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=683b046732848b1af464b1cd786cf95f6e6f155a8d4a83826e11ede8c095ed8c",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Pulli_2023_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261223%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261223T205948Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=c6c33b917bb16f8137190e80843dfb9e959e09f0b304df5bb90e0935143c9c9e",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Pulli_2023_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Pulli_2023_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T074027Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=4338fd009f871b2ea7aa5d22b5b2bf78081df93e7bbae54eed66ee8115d93c60",
    "behaviorHints": {
     "notProxy": true
    }

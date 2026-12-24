@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Udumbanchola_Vision_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Udumbanchola_Vision_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T074427Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2ea6fe37fe43792e2d1522ac2c4c6caf360d8f64519a61bb13cc8ad77a837ab1",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/Udumbanchola_Vision_2026_Original_1080p_HD.mp4?htag=392ebe487d58e9a760802e97f2118ec6006973a38cf03f6b599d042d38eaa4eb&etag=1798098273&ztag=1e6073aa7962f7032d331bdcf1f39d226b1da7cd5d9a237ca5a1cd04a052085e",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/Udumbanchola_Vision_2026_Original_720p_HD_(950_MB).mp4?htag=2ceb5551d9fae8963bb2081b411204bb755bd8e2701230eb9baac9ffc7ef0792&etag=1798098281&ztag=9b0776bcb0ad3e27d72c17668ab6a79186f073f26f9809b91914f588bed6908d",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Udumbanchola_Vision_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Udumbanchola_Vision_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T074446Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=93d6754cc35ff900d7d8deb57bf5794efcdcd064c9f412300b2ff2773df2ee44",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

@@ -57,6 +57,20 @@
    "releaseInfo": "2026"
   },
   {
+   "id": "moviesda:udumbanchola-vision-2026",
+   "type": "movie",
+   "name": "Udumbanchola Vision",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:hail-mary-2026",
+   "type": "movie",
+   "name": "Hail Mary",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:goat-2026",
    "type": "movie",
    "name": "GOAT",
@@ -102,20 +116,6 @@
    "id": "moviesda:delivery-boy-2026",
    "type": "movie",
    "name": "Delivery Boy",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:bachelor-party-deux-2026",
-   "type": "movie",
-   "name": "Bachelor Party Deux",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:law-and-order-2026",
-   "type": "movie",
-   "name": "Law and Order",
    "poster": "",
    "releaseInfo": "2026"
   },
