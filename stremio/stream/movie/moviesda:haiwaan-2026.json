@@ -2,21 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiwaan_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiwaan_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T152052Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=ead97036729564903aa11f274fc7a59dc79b25bd3ccd96cfe8c04d0c67c8476f",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiwaan_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiwaan_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T194351Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=51f892ed15894f7fc346f8683ef20b40ab1645be229d5b3f547a8d713f29152e",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiwaan_2026_Original_1080p_HD_%283.5_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiwaan_2026_Original_1080p_HD_%283.5_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T194354Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a4c1c059799a3b293570746c304e47f2760b7903fd3ed6257e85ca66b295846a",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiwaan_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiwaan_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T152100Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=39b5d33df654fd4bd561b41af6157f0647044cff3a2650a536649f457e6e5d07",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiwaan_2026_Original_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiwaan_2026_Original_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T194402Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=b341d9c82621432f86d7b115c96271985e413245586e46dfdd818becde1153e3",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiwaan_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiwaan_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T152104Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=f2c353eb4bf27e2b52529210235217bf1f0169f8913d00f863f460f48164bddd",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Moviesda.Mobi_-_Haiwaan_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Haiwaan_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261224%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261224T194406Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=9eb87d28b0ee4b4b2e9c4762ac5449a9f587f49a1a136454614c276c8ec1372b",
    "behaviorHints": {
     "notProxy": true
    }
