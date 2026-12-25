@@ -1,0 +1,32 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://app.kollybytes.xyz/Cosmic_Samson_2026_Original_1080p_HD.mp4?htag=a6e542a0152344e2cf808b63d136da351328989ac7e20008079034efb22d63a2&etag=1798163069&ztag=2359295c09da9175f6ffc292b111d00ccae38100bb5328b1b990780a19677e3d",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Cosmic_Samson_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Cosmic_Samson_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T014432Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=45ba36f130cc570fee0944a2e890afb8d5f41f983876b2b3b33b5d3e44bdb7e3",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Cosmic_Samson_2026_Original_720p_HD_%28750_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Cosmic_Samson_2026_Original_720p_HD_%28750_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T014440Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=0beb9e99e1619a7666334fe8d9a8e1f7fd4b851c1a1fbb93374af1547a461e07",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/Cosmic_Samson_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Cosmic_Samson_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T014444Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=03d293a215615d3d3988a547d35f955d689a61676df5460481319feb0ef4f12b",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}

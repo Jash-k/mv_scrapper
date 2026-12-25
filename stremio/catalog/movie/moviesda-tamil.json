@@ -57,6 +57,27 @@
    "releaseInfo": "2026"
   },
   {
+   "id": "moviesda:aagayathil-oru-thaaragai-aot-2026",
+   "type": "movie",
+   "name": "Aagayathil Oru Thaaragai (AOT)",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:cosmic-samson-2026",
+   "type": "movie",
+   "name": "Cosmic Samson",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
+   "id": "moviesda:signal-at-11-30-2026",
+   "type": "movie",
+   "name": "Signal at 11.30",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:haiwaan-2026",
    "type": "movie",
    "name": "Haiwaan",
@@ -102,27 +123,6 @@
    "id": "moviesda:chor-nikal-ke-bhaga-2-2026",
    "type": "movie",
    "name": "Chor Nikal Ke Bhaga 2",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:ramayana-2026",
-   "type": "movie",
-   "name": "Ramayana",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:ene-repeat-2026",
-   "type": "movie",
-   "name": "ENE Repeat",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:orijinal-2026",
-   "type": "movie",
-   "name": "Orijinal",
    "poster": "",
    "releaseInfo": "2026"
   },
