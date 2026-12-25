@@ -2,28 +2,28 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Cosmic_Samson_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Cosmic_Samson_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T134733Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=fa5b29fb2d4a534c85533a748526657cb1a21e0e2a1950f2aaaee8edb09f8bf1",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Cosmic_Samson_2026_Original_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Cosmic_Samson_2026_Original_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T181352Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=6e564c102f4d25792847a07f4299f89fe91e41d7539beccce24465de2dc44c0b",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "1080p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Cosmic_Samson_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Cosmic_Samson_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T134738Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=a5bd7dd2215037ef945d064ee97fd2cb4515d92d08d807233762d7d0646d9a07",
+   "url": "https://kw0.fa0315d9451661c39a65cc06a763bff4.r2.cloudflarestorage.com/Cosmic_Samson_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Cosmic_Samson_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=a313d287945e55eee26f0779b9fb7028%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T181355Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=13480a21dc2c2e314036d8b58037625995d3e5cad7f4ce6888f3950accddc087",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Cosmic_Samson_2026_Original_720p_HD_%28750_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Cosmic_Samson_2026_Original_720p_HD_%28750_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T134747Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=2fbb1a3cb93b64dbcf300660d68d0342e4889e02a86a91aa2a525e207600472d",
+   "url": "https://site.fileraja.click/Cosmic_Samson_2026_Original_720p_HD_(750_MB).mp4?htag=bbeec5e24b9d5adb1032f24d8daade01e3d9ef3c5d9d8b3d50729dddfa5a6fea&etag=1798222443&ztag=a813683c47ec0c50cec45b8437e0ef8bb150d69f7b63c2bae604c730ac992c5e",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Cosmic_Samson_2026_Original_720p_HD.mp4?htag=4db49fded9c3e689fa88b992260c2ba3f6410b75fa986e1ffeb649511fc9d5ae&etag=1798206472&ztag=f786d7edfd584629deebeda6207a874300c4bdbfb479bb10a34d05d4dc3d6d71",
+   "url": "https://app.kollybytes.xyz/Cosmic_Samson_2026_Original_720p_HD.mp4?htag=a1903f36d7bc7afc0a1a25fafa897e6f21932cead86067ec574c51143dd0f296&etag=1798222447&ztag=8eab7c80e888ed8e141f72fd880545f670e83b7bea01c99a776e9bb6578c828f",
    "behaviorHints": {
     "notProxy": true
    }
