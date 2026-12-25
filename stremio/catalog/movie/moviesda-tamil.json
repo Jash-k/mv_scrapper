@@ -57,6 +57,13 @@
    "releaseInfo": "2026"
   },
   {
+   "id": "moviesda:king-2026",
+   "type": "movie",
+   "name": "King",
+   "poster": "",
+   "releaseInfo": "2026"
+  },
+  {
    "id": "moviesda:aagayathil-oru-thaaragai-aot-2026",
    "type": "movie",
    "name": "Aagayathil Oru Thaaragai (AOT)",
@@ -116,13 +123,6 @@
    "id": "moviesda:titanic-2026",
    "type": "movie",
    "name": "Titanic",
-   "poster": "",
-   "releaseInfo": "2026"
-  },
-  {
-   "id": "moviesda:chor-nikal-ke-bhaga-2-2026",
-   "type": "movie",
-   "name": "Chor Nikal Ke Bhaga 2",
    "poster": "",
    "releaseInfo": "2026"
   },

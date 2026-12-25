@@ -1,0 +1,25 @@
+{
+ "streams": [
+  {
+   "title": "1080p • MoviesDa",
+   "url": "https://web.skyvault-assets.xyz/King_2026_HQ_PreDVD_1080p_HD.mp4?htag=e592c71158f69e4c8451404f6890dd0b4d9cb91a427b9c6120555861f28cdb18&etag=1798184654&ztag=36ea844e6c88391df55dc36a6db1297adf09d6086ec253c733222b19199cf073",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://fastspot.fa5a10fde41b12986512801a600ce280.r2.cloudflarestorage.com/King_2026_HQ_PreDVD_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22King_2026_HQ_PreDVD_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=81db46c88a0391c9219abfd7fe69f5b5%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T074422Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=6f52d206fc3a5ef707afb591f9545b88c919669c96c0fd66d0256668ccae6b58",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  },
+  {
+   "title": "720p • MoviesDa",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/King_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22King_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T074426Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=81871028325c620ce76bf1eea1f725cc9c54b1636270932521084e59f4c6b1ab",
+   "behaviorHints": {
+    "notProxy": true
+   }
+  }
+ ]
+}
