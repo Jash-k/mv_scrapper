@@ -2,21 +2,21 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/King_2026_HQ_PreDVD_1080p_HD.mp4?htag=7078dff44aaa93fc053af254fcd3fdb0947cb6b56500b261de4152f3f63b334e&etag=1798198022&ztag=0bf6115122fb0326e9658b62610a6c561b368576d90d656bbf371243ba860db9",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/King_2026_HQ_PreDVD_1080p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22King_2026_HQ_PreDVD_1080p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T134627Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=5f89d215081b2c45750bd28484aa8a80d4b1ab9f227c92f91fa9761f9ce0b276",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://site.fileraja.click/King_2026_HQ_PreDVD_720p_HD.mp4?htag=67e3d23980345e9a71f43d971da5b11f13ae02fc82451ede93d2b5288b98de3f&etag=1798198030&ztag=2b98b739d626413bfd41ac0c5387aa2c35f6255737040f48ecddd836ae82a569",
+   "url": "https://site.fileraja.click/King_2026_HQ_PreDVD_720p_HD.mp4?htag=22f5a3418067074c38ae095108fe240c1142dc9ff713d99d83342e51f4622be6&etag=1798206397&ztag=7ee4e39aab4a003bf9913818bd98272285c1e6828b3f69b40cba3286e561760f",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/King_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22King_2026_HQ_PreDVD_720p_HD_%28950_MB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T112714Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=78ff1176bbff9451583921a68cb8ce15d8e804716ee4d84f0ecb7d919d787ed8",
+   "url": "https://site.fileraja.click/King_2026_HQ_PreDVD_720p_HD_(950_MB).mp4?htag=1b2a50dc4f3de6819df1e61f65070dcecc80f7c7d9c353ef207e087de0c69cd8&etag=1798206402&ztag=340535aa8f5f03d7fa01364167e9e90798b3b0c924444f42ef71584f7339f743",
    "behaviorHints": {
     "notProxy": true
    }
