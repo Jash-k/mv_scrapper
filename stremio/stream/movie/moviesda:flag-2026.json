@@ -2,14 +2,14 @@
  "streams": [
   {
    "title": "1080p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_(3.6_GB).mp4?htag=86ca7a8334e31ad589bdcaeb3dcabf793e47acccbe9da6278258dd3f3d6d630c&etag=1798162904&ztag=b0a15da61a6e97625761f47ac9b3e6452c8e784e06f17bf175391b5307728a3e",
+   "url": "https://api.5a4a40ed2b55cf97fd7bf598ab40ae72.r2.cloudflarestorage.com/Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Flag_2026_Original_1080p_HD_%283.6_GB%29.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=dc771f1df4495bfae12cf86b2fdcfb97%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T040119Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=acfa60a8fc33a8fbc2e48d0ee2f897743bfd748e64b929cc23a61b4fb11ac13e",
    "behaviorHints": {
     "notProxy": true
    }
   },
   {
    "title": "720p • MoviesDa",
-   "url": "https://web.skyvault-assets.xyz/Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4?htag=dfe817ec0a1071d7be3e77a7d625cacddbc95d1fb786a44a3f138c591cde658b&etag=1798162912&ztag=f8f6e06d8f5751a6c20968bdd7f99e88cfefdf83b7aaa711f07aa3319ace0f72",
+   "url": "https://md0.ddd4e6375c4ccc2c2b37f71c5ff555a5.r2.cloudflarestorage.com/Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4?response-content-disposition=attachment%3B%20filename%3D%22Moviesda.Mobi_-_Flag_2026_Original_720p_HD.mp4%22&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ab9a9407454977c1f0e6cbb0e5a749e1%2F20261225%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261225T040131Z&X-Amz-SignedHeaders=host&X-Amz-Expires=172800&X-Amz-Signature=e10ce88e6866d469ba65adbc7dcf7381f11d509b75a22147fbf0575f42c63757",
    "behaviorHints": {
     "notProxy": true
    }
