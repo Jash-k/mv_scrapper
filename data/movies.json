@@ -2086,8 +2086,9 @@
     "imdbId": "tt38958590",
     "name": "Mission: Cross 2",
     "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt38958590/img",
-    "thumbnail": "https://images.metahub.space/poster/small/tt38958590/img"
+    "poster": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+    "thumbnail": "https://image.tmdb.org/t/p/w500/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+    "description": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure."
   },
   {
     "id": "ed61abd722880c44bc604fa77b7ca317",
@@ -7545,12 +7546,7 @@
     "rawText": "Black Gold (2026) Tamil UHD + ESub - [4K, 1080p & 720p - AVC / HEVC - (DD+5.1 - 192Kbps) - 10GB + Rips] - [W]",
     "languages": [
       "Tamil"
-    ],
-    "imdbId": "tt38589436",
-    "name": "Black Gold",
-    "year": 2026,
-    "poster": "https://images.metahub.space/poster/small/tt38589436/img",
-    "thumbnail": "https://images.metahub.space/poster/small/tt38589436/img"
+    ]
   },
   {
     "id": "0f8d829f6e436eb7a46ab339a090d6e5",
